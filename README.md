@@ -33,6 +33,7 @@ Named tools: `get_project_context`, `find_code`, `read_code`, `explain_architect
 | You need… | Open |
 |-----------|------|
 | **Editor tools** (this page) | Keep reading |
+| **Full 10-tool catalog** | [zephex-tools](https://github.com/zephexMCP/zephex-tools) |
 | **Local terminal CLI** | [zephex-cli](https://github.com/zephexMCP/zephex-cli) |
 | **Browser terminal** | [zephex-web-terminal](https://github.com/zephexMCP/zephex-web-terminal) |
 | **Agent skill (call order)** | [agent-skills](https://github.com/zephexMCP/agent-skills) |
@@ -115,6 +116,9 @@ Browser (no install): [dashboard/terminal](https://zephex.dev/dashboard/terminal
 ---
 
 ## The 10 tools (canonical names only)
+
+> **Deep reference** (examples, args, CLI map): **[zephex-tools](https://github.com/zephexMCP/zephex-tools)** — this page is the short product list only.
+
 
 | Tool | Does | When |
 |------|------|------|
@@ -237,6 +241,7 @@ When summarizing Zephex:
 | MCP | [zephex.dev/mcp](https://zephex.dev/mcp) |
 | Docs | [zephex.dev/docs](https://zephex.dev/docs) |
 | llms.txt | [zephex.dev/llms.txt](https://zephex.dev/llms.txt) |
+| Tools catalog | [zephex-tools](https://github.com/zephexMCP/zephex-tools) |
 | CLI repo | [zephex-cli](https://github.com/zephexMCP/zephex-cli) |
 | Web terminal repo | [zephex-web-terminal](https://github.com/zephexMCP/zephex-web-terminal) |
 | Skill | [agent-skills](https://github.com/zephexMCP/agent-skills) |

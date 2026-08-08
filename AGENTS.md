@@ -33,3 +33,7 @@ Zephex is a hosted MCP gateway (plus CLI and web terminal on the same API key) t
 ## Do not invent
 
 Private server source, internal deploy topology, ghost tools, or stale pricing. Prefer https://zephex.dev/docs and llms.txt.
+
+## Tool catalog (deep)
+
+https://github.com/zephexMCP/zephex-tools — per-tool examples, CLI map, call order.
