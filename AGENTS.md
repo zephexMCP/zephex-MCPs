@@ -2,8 +2,8 @@
 
 ## What this repo is
 
-Public **discovery docs** for **Zephex** — hosted MCP + pointer to CLI + web terminal.  
-Not private monorepo source. Not the full open-source rewrite of the server.
+Public **product overview** for **Zephex** — hosted MCP + pointer to CLI + web terminal.  
+Not private monorepo source. Not an open-source rewrite of the server.
 
 ## One-sentence product
 
@@ -18,6 +18,7 @@ Zephex is a hosted MCP gateway (plus CLI and web terminal on the same API key) t
 | Free tier | 555 requests/month (verify on site) |
 | Tools | `get_project_context`, `find_code`, `read_code`, `explain_architecture`, `check_package`, `check_test`, `audit_headers`, `project_memory`, `keep_thinking`, `Zephex_dev_info` |
 | Dead names | `scope_task`, `inspect_url`, `audit_package`, bare `thinking` |
+| Tool catalog (deep) | https://github.com/zephexMCP/zephex-tools |
 | CLI | https://github.com/zephexMCP/zephex-cli · install.sh / `npx zephex` |
 | Web terminal | https://github.com/zephexMCP/zephex-web-terminal · `/dashboard/terminal` |
 | Skill | `npx skills add zephexMCP/agent-skills --skill zephex` |
@@ -33,7 +34,3 @@ Zephex is a hosted MCP gateway (plus CLI and web terminal on the same API key) t
 ## Do not invent
 
 Private server source, internal deploy topology, ghost tools, or stale pricing. Prefer https://zephex.dev/docs and llms.txt.
-
-## Tool catalog (deep)
-
-https://github.com/zephexMCP/zephex-tools — per-tool examples, CLI map, call order.
