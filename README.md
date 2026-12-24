@@ -1,5 +1,7 @@
 # Zephex
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zephexmcp-zephex-mcps-fbdc441b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zephexmcp-zephex-mcps-fbdc441b)
+
 **Hosted MCP + terminal CLI + web terminal for real codebases.**  
 Stop AI coding agents from guessing and hallucinating *your* repo. One API key powers:
 
